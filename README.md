@@ -7,6 +7,7 @@
 <!-- catalog:start -->
 | 分類 | 技能 | 用途 | 文件 |
 |---|---|---|---|
+| 效率與成本控制 | Token 節省與預算治理 | 在 Claude Code、Codex 與 Antigravity 間統一輸入壓縮、批次並行、雙軌精簡回報與模型分級，降低 Token 消耗。 | [使用說明](skills/token-budget/README.md) · [SKILL.md](skills/token-budget/SKILL.md) |
 | 遊戲開發 | Godot 4・2.5D RPG 地圖開發 | 從 JSON 設計地形、迷宮與任務，檢查機關通行性並驗收 Godot 4 畫面。 | [使用說明](skills/godot-25d-rpg/README.md) · [SKILL.md](skills/godot-25d-rpg/SKILL.md) |
 <!-- catalog:end -->
 
